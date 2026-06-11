@@ -12,7 +12,6 @@
 
 * Data Structures & Algorithms
 * Frontend Development
-* Backend Development
 * Git & GitHub
 * Placement Preparation
 
@@ -21,7 +20,11 @@
 ⚡ Fun Fact: I love turning ideas into real-world applications and learning something new every day.
 
 # 💫 About Me:
-I am a final yearStudent of Bachaler of computer Application <br>from maharana pratap Group of Institutions <br>knowsdays im learning web developement for making project 
+I am a final-year Bachelor of Computer Applications (BCA) student at Maharana Pratap Group of Institutions.
+
+Currently, I am learning Web Development and building projects to enhance my practical skills and gain hands-on experience in modern web technologies.
+
+I am passionate about software development, problem-solving, and continuously improving my programming skills through learning and real-world projects.
 
 
 ## 🌐 Socials:
